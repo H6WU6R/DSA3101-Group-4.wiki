@@ -1,13 +1,13 @@
 Welcome to the DSA3101-Project-3 wiki!
 
-# 1. Project Overview: 
+# Project Overview: 
 
 - Objective: 
 - Problem Statement:
 - Industry Context: 
 - Why It’s a Problem: 
 
-# 2. Answers to the 10 Business Questions: 
+# Answers to the 10 Business Questions: 
 
 A1:
 
@@ -39,10 +39,10 @@ B4:
 
 B5:
 
-# 3. Insights and Business Impact: 100-150 words
+# Insights and Business Impact: 
 
 
-# 4. Recommendations: 100-150 words
+# Recommendations: 
 
 
-# 5. Conclusion and Next Steps: 100-150 words
+# Conclusion and Next Steps: 

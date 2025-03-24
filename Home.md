@@ -1,13 +1,13 @@
 Welcome to the DSA3101-Project-3 wiki!
 
-# 1. Project Overview: 200-250 words
+# 1. Project Overview: 
 
 - Objective: 
 - Problem Statement:
 - Industry Context: 
 - Why It’s a Problem: 
 
-# 2. Answers to the 10 Business Questions: 1,200-1,500 words (about 120-150 words per question)
+# 2. Answers to the 10 Business Questions: 
 
 A1:
 
@@ -21,7 +21,7 @@ A5:
 
 B1:
 
-Business Question B2: What strategies can we implement to optimize marketing campaigns in real-time?
+**Business Question B2: What strategies can we implement to optimize marketing campaigns in real-time?**
 Data and Analysis: We utilized user behavioral data and historical preferences to design a multi-armed bandit system, like Thompson sampling that adjusts marketing-specific variables from a static decision. Campaign effectiveness varies significantly across customer segments, with engagement metrics like website visits and click-through-rates being strong predictors of conversion probability.
 Key Insight: A self-adapting method is becoming more essential to understand customers better over a once-and-for-all model. The bandit algorithms learn which parameters (offers, timing, messaging) work best for specific customer segments through continuous feedback loops. The nature of capturing individual needs contributes to more personalized customer experiences and higher conversion rates.
 Business Impact: Implementing this real-time optimization system will transform static, inefficient marketing campaigns into dynamic, personalized interactions. This addresses the fundamental pain point of wasted marketing budget and missed opportunities from delayed insights. The bank can achieve higher ROI by continuously capturing and adapting to customer preferences, ultimately leading to increased revenue and customer satisfaction.

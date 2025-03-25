@@ -28,7 +28,7 @@ Welcome to the DSA3101-Project-3 wiki!
 
 
 
-### **Business Question A3: How do customer behaviors vary across different segments?
+### **Business Question A3: How do customer behaviors vary across different segments?**
 
 **Data and Analysis:** Customers were segmented using behavioral metrics from product usage, transaction history, and digital engagement. Techniques like ANOVA and correlation checks identified key patterns in purchase behavior, engagement depth, and revenue contribution.
 

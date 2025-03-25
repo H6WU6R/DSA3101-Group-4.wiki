@@ -28,14 +28,13 @@ Welcome to the DSA3101-Project-3 wiki!
 
 
 
-A3:
-Data and Analysis:
-Customers were segmented using behavioral metrics from product usage, transaction history, and digital engagement. Techniques like ANOVA and correlation checks identified key patterns in purchase behavior, engagement depth, and revenue contribution.
-Key Insight:
-Segment 0 and Segment 4 emerged as high-value groups with strong purchase frequency, high CLV, and active engagement, making them ideal for upselling and loyalty programs. Segments 2 and 3 show balanced performance with room to grow through targeted promotions. Segments 1 and 5 contribute the least, showing low engagement and conversion.
-Business Impact:
-Marketing efforts should focus on Segment 0 and Segment 4 with personalized offers, premium product pushes, and loyalty rewards. Segments 2 and 3 should be nurtured with promotions to increase value. Spending on Segments 1 and 5 should be minimized, using re-engagement campaigns or considering cost-saving exits. Enhancing email content to drive clicks rather than opens will improve digital conversion.
+### **Business Question A3: How do customer behaviors vary across different segments?
 
+**Data and Analysis:** Customers were segmented using behavioral metrics from product usage, transaction history, and digital engagement. Techniques like ANOVA and correlation checks identified key patterns in purchase behavior, engagement depth, and revenue contribution.
+
+**Key Insight:** Segment 0 and Segment 4 emerged as high-value groups with strong purchase frequency, high CLV, and active engagement, making them ideal for upselling and loyalty programs. Segments 2 and 3 show balanced performance with room to grow through targeted promotions. Segments 1 and 5 contribute the least, showing low engagement and conversion.
+
+**Business Impact:** Marketing efforts should focus on Segment 0 and Segment 4 with personalized offers, premium product pushes, and loyalty rewards. Segments 2 and 3 should be nurtured with promotions to increase value. Spending on Segments 1 and 5 should be minimized, using re-engagement campaigns or considering cost-saving exits. Enhancing email content to drive clicks rather than opens will improve digital conversion.
 
 
 A4:

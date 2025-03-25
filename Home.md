@@ -10,13 +10,11 @@ Welcome to the DSA3101-Project-3 wiki!
 # Answers to the 10 Business Questions: 
 
 A1:
-How can we effectively segment customers based on their banking behavior and preferences?  
+Data and analysis: I used the ‘Predict Conversion in Digital Marketing Dataset’ to segment customers based on features including demographic, market-specific, engagement related and historical features. To better segment them, categorical variables were encoded, and PCA was applied for dimensionality reduction. I choose K-means as my model to do segmentation, and select the best number of PCA components and number of clusters.
 
-I cleaned the data by removing redundant columns, ensuring features were not highly skewed or highly correlated. Categorical variables were encoded, and PCA was applied for dimensionality reduction. 
+Key Insight: Using silhouette score as the evaluation metric, customers were segmented into 6 groups.  The segmentation revealed distinct customer groups with different information and performances. For example, some clusters show low digital engagement compared to others.
 
-K-means clustering was used for segmentation, with the silhouette score as the evaluation metric. Based on score comparisons, customers were segmented into 6 groups.  
-
-The segmentation revealed distinct customer groups with different demographic information, preferences, and transaction patterns.  This segmentation allows targeted marketing, personalized banking services, and optimized customer engagement strategies to improve retention and satisfaction.
+Business Impact: This segmentation allows business to analyse underlying customers behaviours based on their distinct features, and therefore provide more personalized banking services, and customer engagement strategies to improve customer satisfaction.
 
 A2:
 

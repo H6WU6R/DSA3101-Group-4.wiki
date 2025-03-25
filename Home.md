@@ -8,12 +8,13 @@ Welcome to the DSA3101-Project-3 wiki!
 
 # Answers to the 10 Business Questions: 
 
-A1:
-Data and analysis: I used the ‘Predict Conversion in Digital Marketing Dataset’ to segment customers based on features including demographic, market-specific, engagement related and historical features. To better segment them, categorical variables were encoded, and PCA was applied for dimensionality reduction. I choose K-means as my model to do segmentation, and select the best number of PCA components and number of clusters.
+### ** A1:How can we segment customers effectively based on their banking behaviour adn preferences? Identify key segments with distinct behaviours **
 
-Key Insight: Using silhouette score as the evaluation metric, customers were segmented into 6 groups.  The segmentation revealed distinct customer groups with different information and performances. For example, some clusters show low digital engagement compared to others.
+**Data and analysis**: I used the ‘Predict Conversion in Digital Marketing Dataset’ to segment customers based on features including demographic, market-specific, engagement related and historical features. To better segment them, categorical variables were encoded, and PCA was applied for dimensionality reduction. I choose K-means as my model to do segmentation, and select the best number of PCA components and number of clusters.
 
-Business Impact: This segmentation allows business to analyse underlying customers behaviours based on their distinct features, and therefore provide more personalized banking services, and customer engagement strategies to improve customer satisfaction.
+**Key Insight**: Using silhouette score as the evaluation metric, customers were segmented into 6 groups.  The segmentation revealed distinct customer groups with different information and performances. For example, some clusters show low digital engagement compared to others.
+
+**Business Impact**: This segmentation allows business to analyse underlying customers behaviours based on their distinct features, and therefore provide more personalized banking services, and customer engagement strategies to improve customer satisfaction.
 
 
 

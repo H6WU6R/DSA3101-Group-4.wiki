@@ -10,6 +10,13 @@ Welcome to the DSA3101-Project-3 wiki!
 # Answers to the 10 Business Questions: 
 
 A1:
+How can we effectively segment customers based on their banking behavior and preferences?  
+
+I cleaned the data by removing redundant columns, ensuring features were not highly skewed or highly correlated. Categorical variables were encoded, and PCA was applied for dimensionality reduction. 
+
+K-means clustering was used for segmentation, with the silhouette score as the evaluation metric. Based on score comparisons, customers were segmented into 6 groups.  
+
+The segmentation revealed distinct customer groups with different demographic information, preferences, and transaction patterns.  This segmentation allows targeted marketing, personalized banking services, and optimized customer engagement strategies to improve retention and satisfaction.
 
 A2:
 

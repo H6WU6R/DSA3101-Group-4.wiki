@@ -8,7 +8,7 @@ Welcome to the DSA3101-Project-3 wiki!
 
 # Answers to the 10 Business Questions: 
 
-### **A1:How can we segment customers effectively based on their banking behaviour adn preferences? Identify key segments with distinct behaviours.**
+### **Business Question A1: How can we segment customers effectively based on their banking behaviour adn preferences? Identify key segments with distinct behaviours.**
 
 **Data and analysis**: I used the ‘Predict Conversion in Digital Marketing Dataset’ to segment customers based on features including demographic, market-specific, engagement related and historical features. To better segment them, categorical variables were encoded, and PCA was applied for dimensionality reduction. I choose K-means as my model to do segmentation, and select the best number of PCA components and number of clusters.
 

@@ -31,7 +31,13 @@ A4:
 
 A5:
 
-B1:
+### **Business Question B1: How can we predict individual customer preferences and needs for marketing purposes?** 
+
+**Data and Analysis:** We integrate purchase history, demographics, and credit profiles to derive nine financial product categories. Composite binary labels that indicate customer interest are generated using predefined rules that reflects joint effects of relevant features. We then employ LightFM, a recommendation model that jointly learns user and product representations, to capture complex customer-product relationships and output the top three financial products most aligned with each customer's needs.  
+
+**Key Insight:** Leveraging user–item interactions offers better approach than relying on individual features. The complex interplay between transactional behavior and demographic characteristics reflects accurate real-life customer needs, enables more personalized recommendations.   
+
+**Business Impact:** With more effective marketing campaigns, the bank can move beyond one-size-fits-all strategies to deliver timely, relevant offers—driving higher engagement and conversion rates. This targeted approach reduces marketing costs, boosts ROI, and strengthens customer satisfaction and loyalty in a competitive financial landscape.
 
 **Business Question B2: What strategies can we implement to optimize marketing campaigns in real-time?**
 Data and Analysis: We utilized user behavioral data and historical preferences to design a multi-armed bandit system, like Thompson sampling that adjusts marketing-specific variables from a static decision. Campaign effectiveness varies significantly across customer segments, with engagement metrics like website visits and click-through-rates being strong predictors of conversion probability.

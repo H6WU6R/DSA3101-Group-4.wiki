@@ -15,7 +15,15 @@ Key Insight: Using silhouette score as the evaluation metric, customers were seg
 
 Business Impact: This segmentation allows business to analyse underlying customers behaviours based on their distinct features, and therefore provide more personalized banking services, and customer engagement strategies to improve customer satisfaction.
 
+
 A2:
+### **Business Question A2: What factors are most strongly correlated with customer engagement in marketing campaigns?** 
+
+**Data and Analysis:** Using the Predict Conversion in Digital Marketing dataset, I developed a classification pipeline to model customer engagement, measured by the Conversion target. After preprocessing—cleaning, encoding categorical features, and standardizing numerical ones—I trained five models: Logistic Regression, SVM, Random Forest, Gradient Boosting, and XGBoost. Hyperparameter tuning was performed using GridSearchCV, and model performance was evaluated using accuracy, ROC-AUC, confusion matrices, and classification reports. Feature importance was assessed via tree-based feature importances and linear model coefficients.
+
+**Key Insight:** PagesPerVisit, TimeOnSite, and ClickThroughRate consistently ranked among the top predictors across all models. EmailClicks and AdSpend showed strong influence, especially in XGBoost. Historical factors like PreviousPurchases also contributed meaningfully.
+
+**Business Impact:** Customers with deeper website engagement and email interaction are far more likely to convert. Targeting these segments can significantly improve marketing efficiency.
 
 A3:
 Data and Analysis:

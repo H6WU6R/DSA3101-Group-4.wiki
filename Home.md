@@ -66,7 +66,7 @@ A5:
 
 
 
-### **Business Question B3: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
+### **Business Question B3: How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?**
 
 **Data and Analysis:** We analyzed a dataset with marketing costs and customer transaction history, demographics, and engagement metrics to predict customer lifetime value via predictive modeling. Key variables include customer tenure length, recency of purchase, frequency of purchase, and monetary value. We applied the Negative Binomial Distribution (NBD) and Gamma-Gamma model to estimate customer lifetime value. The ROI of a campaign will be revenue generated (in terms of customer spendings) minus cost of acquiring a customer.
 
